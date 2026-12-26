@@ -1,5 +1,6 @@
 ---
 title: About us
-published: false
+published: true
+seo: {}
 ---
-Write your own text here.
+We are selling Printable Animal Wall Art
